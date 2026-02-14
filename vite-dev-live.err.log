@@ -1,0 +1,126 @@
+[2m16:46:36[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\src\contexts\LanguageContext.tsx: Unexpected token (98:1)
+
+[0m [90m  96 |[31m     }[33m,[31m [setStoreLanguage])[33m;[31m
+ [90m  97 |[31m     localStorage[33m.[31msetItem([33mLANGUAGE_STORAGE_KEY[31m[33m,[31m lang)[33m;[31m
+[31m[1m>[22m[31m[90m  98 |[31m }[33m,[31m [])[33m;[31m
+ [90m     |[31m  [31m[1m^[22m[31m
+ [90m  99 |[31m
+ [90m 100 |[31m [90m// Toggle between languages[31m
+ [90m 101 |[31m [36mconst[31m toggleLanguage [33m=[31m useCallback([36masync[31m () [33m=>[31m {[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/FADL/Desktop/project4/iraqi-marketplace-pwa-development/src/contexts/LanguageContext.tsx[39m:98:1
+[33m  100|  // Toggle between languages
+  101|  const toggleLanguage = useCallback(async () => {
+  102|      const newLang: LanguageCode = language === 'en' ? 'ar' : 'en';
+     |              ^
+  103|      await setLanguage(newLang);
+  104|  }, [language, setLanguage]);[39m
+      at constructor (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:365:19)
+      at TypeScriptParserMixin.raise (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:6599:19)
+      at TypeScriptParserMixin.unexpected (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:6619:16)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:11442:22)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:9786:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10784:23)
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10780:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12421:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10780:17)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12895:23)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12767:17)
+      at TypeScriptParserMixin.parseModuleItem (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12744:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:13316:36)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:13309:10)
+      at TypeScriptParserMixin.parseProgram (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12622:10)
+      at TypeScriptParserMixin.parseTopLevel (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12612:25)
+      at TypeScriptParserMixin.parse (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:14488:25)
+      at TypeScriptParserMixin.parse (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10126:18)
+      at parse (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:14522:38)
+      at parser (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\core\lib\transformation\normalize-file.js:64:37)
+      at normalizeFile.next (<anonymous>)
+      at run (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:261:32)
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:223:11)
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:189:28
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:113:33
+      at step (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:287:14)
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:223:11)
+[2m16:46:36[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\src\contexts\LanguageContext.tsx: Unexpected token (98:1)
+
+[0m [90m  96 |[31m     }[33m,[31m [setStoreLanguage])[33m;[31m
+ [90m  97 |[31m     localStorage[33m.[31msetItem([33mLANGUAGE_STORAGE_KEY[31m[33m,[31m lang)[33m;[31m
+[31m[1m>[22m[31m[90m  98 |[31m }[33m,[31m [])[33m;[31m
+ [90m     |[31m  [31m[1m^[22m[31m
+ [90m  99 |[31m
+ [90m 100 |[31m [90m// Toggle between languages[31m
+ [90m 101 |[31m [36mconst[31m toggleLanguage [33m=[31m useCallback([36masync[31m () [33m=>[31m {[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/FADL/Desktop/project4/iraqi-marketplace-pwa-development/src/contexts/LanguageContext.tsx[39m:98:1
+[33m  100|  // Toggle between languages
+  101|  const toggleLanguage = useCallback(async () => {
+  102|      const newLang: LanguageCode = language === 'en' ? 'ar' : 'en';
+     |              ^
+  103|      await setLanguage(newLang);
+  104|  }, [language, setLanguage]);[39m
+      at constructor (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:365:19)
+      at TypeScriptParserMixin.raise (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:6599:19)
+      at TypeScriptParserMixin.unexpected (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:6619:16)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:11442:22)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:11081:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:11066:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:11046:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:9837:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10899:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10904:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10881:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10831:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:9786:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10784:23)
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10780:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12421:16)
+      at TypeScriptParserMixin.parseExpression (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10780:17)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12895:23)
+      at TypeScriptParserMixin.parseStatementContent (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:9508:18)
+      at TypeScriptParserMixin.parseStatementLike (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12767:17)
+      at TypeScriptParserMixin.parseModuleItem (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12744:17)
+      at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:13316:36)
+      at TypeScriptParserMixin.parseBlockBody (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:13309:10)
+      at TypeScriptParserMixin.parseProgram (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12622:10)
+      at TypeScriptParserMixin.parseTopLevel (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:12612:25)
+      at TypeScriptParserMixin.parse (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:14488:25)
+      at TypeScriptParserMixin.parse (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:10126:18)
+      at parse (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\parser\lib\index.js:14522:38)
+      at parser (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\core\lib\parser\index.js:41:34)
+      at parser.next (<anonymous>)
+      at normalizeFile (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\core\lib\transformation\normalize-file.js:64:37)
+      at normalizeFile.next (<anonymous>)
+      at run (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\core\lib\transformation\index.js:22:50)
+      at run.next (<anonymous>)
+      at transform (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\core\lib\transform.js:22:33)
+      at transform.next (<anonymous>)
+      at step (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:261:32)
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:223:11)
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:189:28
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\@babel\core\lib\gensync-utils\async.js:67:7
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:113:33
+      at step (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:287:14)
+      at C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:273:13
+      at async.call.result.err.err (C:\Users\FADL\Desktop\project4\iraqi-marketplace-pwa-development\node_modules\gensync\index.js:223:11)
